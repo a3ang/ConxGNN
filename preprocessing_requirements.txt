@@ -1,0 +1,32 @@
+# IEMOCAP 데이터 전처리를 위한 Python 라이브러리
+
+# 기본 라이브러리
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# 딥러닝 프레임워크
+torch>=1.9.0
+transformers>=4.20.0
+
+# 텍스트 임베딩
+sentence-transformers>=2.2.0
+
+# 오디오 처리
+librosa>=0.9.0
+soundfile>=0.10.0
+audioread>=2.1.9
+pydub>=0.25.1
+
+# 비디오/이미지 처리
+opencv-python>=4.5.0
+mediapipe>=0.8.10
+Pillow>=8.3.0
+
+# 유틸리티
+tqdm>=4.62.0
+scikit-learn>=0.24.0
+
+# 선택적 (더 나은 성능)
+# opensmile>=2.4.0  # 설치가 복잡하므로 선택사항
+# face-recognition>=1.3.0  # dlib 의존성 있음
